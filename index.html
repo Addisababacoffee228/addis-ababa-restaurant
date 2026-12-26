@@ -1,197 +1,70 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Addis Ababa Coffee & Restaurant | Hail</title>
-<meta name="description" content="Authentic Ethiopian food, coffee and fresh drinks in Hail, Saudi Arabia. Order on WhatsApp.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Addis Ababa Coffee & Restaurant in Sadian Sharqi, Hail, Saudi Arabia. Ethiopian coffee and traditional food.">
+<title>Addis Ababa Coffee & Restaurant | Hail, Saudi Arabia</title>
 <style>
-:root {
-  --dark:#20140e;
-  --brown:#54301c;
-  --gold:#d6a45d;
-  --cream:#fff9ef;
-  --green:#167c4a;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:#2d2119}
-header{
-  background:linear-gradient(135deg,#160e09,#422617 60%,#704322);
-  color:white;text-align:center;padding:65px 20px 75px;
-  position:relative;overflow:hidden
-}
-header:before,header:after{
-  content:"";position:absolute;border:1px solid #d6a45d55;
-  border-radius:50%;width:280px;height:280px
-}
-header:before{top:-170px;left:-100px}
-header:after{bottom:-210px;right:-100px;width:380px;height:380px}
-.logo{font-size:55px;margin-bottom:10px}
-header h1{font-size:clamp(36px,7vw,62px);margin:8px 0;letter-spacing:2px}
-header h2{font-size:clamp(19px,4vw,27px);color:var(--gold);margin:12px 0}
-header p{font-size:18px;color:#f3e7d8;line-height:1.7}
-.gold-line{width:85px;height:3px;background:var(--gold);margin:22px auto}
-.btn{
- display:inline-block;background:var(--green);color:white;
- padding:16px 27px;border-radius:12px;text-decoration:none;
- font-weight:bold;margin:10px 5px;transition:.2s
-}
-.btn:hover{background:#0d6038;transform:translateY(-2px)}
-.btn.gold{background:var(--gold);color:#26170e}
-nav{
- background:#fff;display:flex;justify-content:center;gap:25px;
- padding:17px 10px;position:sticky;top:0;z-index:10;
- box-shadow:0 3px 15px #00000012;flex-wrap:wrap
-}
-nav a{color:var(--brown);text-decoration:none;font-weight:bold}
-section{max-width:1100px;margin:auto;padding:55px 22px}
-h2.section-title{text-align:center;color:var(--brown);font-size:34px;margin:0 0 12px}
-.subtitle{text-align:center;color:#806b59;margin-bottom:35px;line-height:1.6}
-.welcome{
- background:linear-gradient(135deg,#f5e8d5,#fffaf1);
- border:1px solid #ead7bd;border-radius:22px;padding:35px 25px;
- text-align:center;box-shadow:0 12px 35px #56351b12
-}
-.welcome h2{font-size:30px;color:var(--brown)}
-.welcome p{font-size:17px;line-height:1.9}
-.info{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin:25px 0}
-.info span{background:#fff;border:1px solid #ead9c4;padding:12px 17px;border-radius:10px}
-.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.item{
- background:white;border:1px solid #eadbc8;border-radius:16px;
- padding:22px;box-shadow:0 7px 22px #3d25100b;
- transition:.2s
-}
-.item:hover{transform:translateY(-5px);box-shadow:0 12px 28px #3d25101c}
-.item h3{margin:0 0 12px;font-size:20px;color:#38251a}
-.price{font-size:22px;font-weight:bold;color:var(--green)}
-.order{
- display:block;text-align:center;text-decoration:none;
- background:#167c4a;color:white;padding:12px;border-radius:9px;
- margin-top:17px;font-weight:bold
-}
-.order:hover{background:#0d6038}
-.contact{
- background:linear-gradient(135deg,#21140d,#4b2b19);
- color:white;text-align:center;border-radius:22px;padding:40px 22px
-}
-.contact h2{color:var(--gold);font-size:30px}
-.contact p{line-height:1.9}
-footer{background:#160e09;color:#e9d8c4;text-align:center;padding:28px 15px;line-height:1.8}
-footer strong{color:var(--gold)}
-@media(max-width:600px){
- header{padding:50px 16px 60px}
- nav{gap:15px;font-size:14px}
- section{padding:40px 16px}
- .welcome{padding:25px 17px}
- h2.section-title{font-size:29px}
-}
+:root{--ink:#24180f;--coffee:#4a2b1c;--gold:#d9a441;--cream:#fff8ec;--muted:#74665a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+header{background:#21150f;color:#fff;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;position:sticky;top:0;z-index:5}
+.brand{font-weight:800;letter-spacing:.5px;font-size:18px}.brand span{color:var(--gold)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}
+.hero{min-height:570px;padding:90px 7%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(28,17,10,.92),rgba(28,17,10,.52)),url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-inner{max-width:720px}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.03;margin:16px 0}.hero p{font-size:18px;max-width:580px;color:#f3e8d9}
+.btn{display:inline-block;background:var(--gold);color:#24180f;text-decoration:none;padding:13px 22px;border-radius:4px;font-weight:800;margin:10px 10px 0 0}.btn.outline{background:transparent;border:1px solid #fff;color:white}
+section{padding:76px 7%}.section-head{text-align:center;max-width:720px;margin:0 auto 38px}.section-head h2{font-size:36px;margin:5px 0 10px;color:var(--coffee)}.section-head p{color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.about img{width:100%;height:370px;object-fit:cover;border-radius:8px}.about h2{font-size:36px;color:var(--coffee);line-height:1.15}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.menu-card{background:white;padding:25px;border-radius:8px;border:1px solid #eee2d1}.menu-card .symbol{font-size:30px}.menu-card h3{margin:10px 0 5px;color:var(--coffee)}.menu-card p{margin:0;color:var(--muted);font-size:14px}
+.menu-wrap{background:#f2e6d4}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#fff;padding:24px;border-radius:8px;text-align:center}.feature b{display:block;color:var(--coffee);font-size:18px;margin:8px}
+.contact{background:#24180f;color:white}.contact .section-head h2{color:white}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.contact-card{background:#352419;padding:24px;border-radius:8px}.contact-card small{color:var(--gold);text-transform:uppercase;letter-spacing:1px}.contact-card a{color:white}
+footer{background:#160e09;color:#c9b9a8;padding:22px 7%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:14px}.hero{min-height:520px;padding:70px 6%}.about{grid-template-columns:1fr}.menu-grid,.features,.contact-grid{grid-template-columns:1fr}.about img{height:260px}section{padding:58px 6%}}
 </style>
 </head>
 <body>
-
 <header>
- <div class="logo">☕</div>
- <h1>ADDIS ABABA</h1>
- <h2>COFFEE & RESTAURANT</h2>
- <div class="gold-line"></div>
- <p>Authentic Ethiopian Food • Traditional Coffee • Fresh Drinks</p>
- <a class="btn gold" href="#menu">Explore Our Menu</a>
- <a class="btn" href="https://wa.me/966541791509">Order on WhatsApp</a>
+  <div class="brand">ADDIS ABABA <span>COFFEE & RESTAURANT</span></div>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#contact">Contact</a></nav>
 </header>
-
-<nav>
- <a href="#home">Home</a>
- <a href="#menu">Food Menu</a>
- <a href="#coffee">Coffee & Drinks</a>
- <a href="#contact">Contact</a>
-</nav>
-
-<section id="home">
- <div class="welcome">
-  <h2>Welcome to Addis Ababa</h2>
-  <p>Experience the rich taste of authentic Ethiopian food and traditional coffee. Freshly prepared and served with care in Hail, Saudi Arabia.</p>
-  <div class="info">
-   <span>📍 Sadian Sharqi, Hail</span>
-   <span>🕒 12:00 PM – 2:00 AM</span>
-   <span>🚗 Delivery Details on WhatsApp</span>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div class="eyebrow">A taste of Ethiopia in Hail</div>
+  <h1>Tradition in<br>Every Cup.</h1>
+  <p>Discover the warmth of Ethiopian coffee and the rich flavours of traditional Ethiopian food at Addis Ababa Coffee & Restaurant.</p>
+  <a class="btn" href="https://wa.me/966541791509?text=Hello%20Addis%20Ababa%20Restaurant%2C%20I%20would%20like%20to%20order.">Order on WhatsApp</a>
+  <a class="btn outline" href="#menu">Explore our menu</a>
+</div></section>
+<section id="about"><div class="about">
+  <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1100&q=85" alt="Freshly brewed coffee">
+  <div><div class="eyebrow">Welcome</div><h2>More than coffee.<br>A cultural experience.</h2>
+  <p>At Addis Ababa Coffee & Restaurant, we celebrate Ethiopian hospitality through aromatic coffee, comforting traditional dishes and a welcoming atmosphere.</p>
+  <p>Visit us in Sadian Sharqi, Hail, and enjoy a memorable taste of Ethiopia.</p>
   </div>
-  <a class="btn" href="https://wa.me/966541791509">Contact on WhatsApp</a>
- </div>
-</section>
-
-<section id="menu">
- <h2 class="section-title">Our Ethiopian Food Menu</h2>
- <p class="subtitle">Discover the authentic flavours of Ethiopia.</p>
- <div class="menu-grid" id="food-list"></div>
-</section>
-
-<section id="coffee">
- <h2 class="section-title">Coffee & Fresh Drinks</h2>
- <p class="subtitle">Enjoy every sip of our coffee and refreshing drinks.</p>
- <div class="menu-grid" id="drink-list"></div>
-</section>
-
-<section id="contact">
- <div class="contact">
-  <h2>Visit Addis Ababa</h2>
-  <p>📍 Sadian Sharqi, Hail, Saudi Arabia</p>
-  <p>📞 +966 541 791 509</p>
-  <p>🕒 Open daily: 12:00 PM – 2:00 AM</p>
-<p>Delivery details and charges: Contact us on WhatsApp.</p>
-  <a class="btn gold" href="https://wa.me/966541791509">Chat & Order on WhatsApp</a>
- </div>
-</section>
-
-<footer>
- <strong>ADDIS ABABA COFFEE & RESTAURANT</strong><br>
- Sadian Sharqi, Hail, Saudi Arabia<br>
- © 2026 Addis Ababa. All Rights Reserved.
-</footer>
-
-<script>
-const phone = "966541791509";
-
-const food = [
- ["Mahabarawe",55],
- ["Ketfo",45],
- ["Kaiwat",30],
- ["Doro wat",35],
- ["Tips (Gorodh Gorodh)",35],
- ["Kai Tips",35],
- ["Konta Fer Fer",35],
- ["Baiyainatu",25],
- ["Sega Fer Fer",35],
- ["Tips Dekak",35],
- ["Shiro",20],
- ["Dry Tips",35],
- ["Injara Fer Fer",25],
- ["Konta Fer fer spl",35]
-];
-
-const drinks = [
- ["Eathupian Balack Coffee",5],
- ["Coffee Ethulium",5],
- ["V60 Hot",8],
- ["V60 Cold",8],
- ["Esspresso",6],
- ["Mojito",10]
-];
-
-function showItems(items, target){
- document.getElementById(target).innerHTML = items.map(([name,price]) => `
-  <div class="item">
-   <h3>${name}</h3>
-   <div class="price">${price} SAR</div>
-   <a class="order" href="https://wa.me/${phone}?text=${encodeURIComponent("Hello Addis Ababa! I would like to order "+name+". Price: "+price+" SAR.")}">Order on WhatsApp</a>
-  </div>
- `).join("");
-}
-showItems(food,"food-list");
-showItems(drinks,"drink-list");
-</script>
-
-</body>
-</html>
+</div></section>
+<section class="menu-wrap" id="menu"><div class="section-head"><div class="eyebrow">Our favourites</div><h2>Explore the Menu</h2><p>A selection of Ethiopian favourites and freshly prepared drinks. Ask us for today's full menu and availability.</p></div>
+<div class="menu-grid">
+  <article class="menu-card"><div class="symbol">🍲</div><h3>Ketfo</h3><p>A much-loved Ethiopian traditional speciality.</p></article>
+  <article class="menu-card"><div class="symbol">🥘</div><h3>Doro Wat</h3><p>A rich and flavourful Ethiopian chicken stew.</p></article>
+  <article class="menu-card"><div class="symbol">🍛</div><h3>Baiainatu</h3><p>A colourful combination of traditional sides.</p></article>
+  <article class="menu-card"><div class="symbol">🍖</div><h3>Tibs</h3><p>Savoury Ethiopian-style sautéed meat.</p></article>
+  <article class="menu-card"><div class="symbol">☕</div><h3>Ethiopian Black Coffee</h3><p>Enjoy the aroma and character of Ethiopian coffee.</p></article>
+  <article class="menu-card"><div class="symbol">🧊</div><h3>V60 & Cold Drinks</h3><p>Fresh coffee options and refreshing drinks.</p></article>
+</div></section>
+<section><div class="section-head"><div class="eyebrow">Our promise</div><h2>Made for good moments</h2></div><div class="features">
+<div class="feature"><div class="symbol">🇪🇹</div><b>Ethiopian Heritage</b><span>Traditional flavours and coffee culture.</span></div>
+<div class="feature"><div class="symbol">❤️</div><b>Warm Hospitality</b><span>A friendly welcome every time you visit.</span></div>
+<div class="feature"><div class="symbol">📍</div><b>Convenient Location</b><span>Find us in Sadian Sharqi, Hail.</span></div>
+</div></section>
+<section class="contact" id="contact"><div class="section-head"><div class="eyebrow">Come say hello</div><h2>Visit Addis Ababa</h2><p>We look forward to welcoming you.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><small>Location</small><h3>Sadian Sharqi</h3><p>Hail, Saudi Arabia</p><a href="https://www.google.com/maps/search/?api=1&query=Addis+Ababa+Coffee+Restaurant+Sadian+Sharqi+Hail+Saudi+Arabia">Get directions ↗</a></div>
+<div class="contact-card"><small>Call / WhatsApp</small><h3>+966 54 179 1509</h3><p>For enquiries and orders</p><a href="https://wa.me/966541791509">Chat on WhatsApp ↗</a></div>
+<div class="contact-card"><small>Delivery</small><h3>Order with ease</h3><p>Ask our team about delivery availability on HungerStation and Keeta.</p></div>
+</div></section>
+</main>
+<footer><span>© <span id="year">2026</span> Addis Ababa Coffee & Restaurant</span><span>Sadian Sharqi · Hail · Saudi Arabia</span></footer>
+</body></html>
